@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 8 | Table &amp; Audio Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <span class="eyebrow"></span>
+      <h1>Table <span>&amp;</span> Media Player</h1>
+      <p></p>
+    </header>
+
+    <div class="layout">
+      <section class="music-panel" aria-label="Music player">
+        <img class="cover" src="assets/cover.jpg" alt="Blue and black Bad Pees cover art">
+        <div class="music-info">
+
+          <h2>Cherry Flavored<br><em>(Inside Your Heart)</em></h2>
+          <p>wave to earth</p>
+          <audio controls preload="metadata" aria-label="Play Cherry Flavored (Inside Your Heart)">
+            <source src="assets/cherry-flavored-inside-your-heart.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+      </section>
+
+      <section class="details-panel" aria-labelledby="details-heading">
+        <div class="details-head"><span class="small-label"></span><h2 id="details-heading">Song Information</h2></div>
+        <table>
+          <tbody>
+            <tr><th scope="row">Song Title</th><td>Cherry Flavored (Inside Your Heart)</td></tr>
+            <tr><th scope="row">Artist</th><td>wave to earth</td></tr>
+            <tr><th scope="row">Media Type</th><td>Audio</td></tr>
+            <tr><th scope="row">File Format</th><td>MP3</td></tr>
+          </tbody>
+        </table>
+
+      </section>
+    </div>
+  </main>
+</body>
+</html>
